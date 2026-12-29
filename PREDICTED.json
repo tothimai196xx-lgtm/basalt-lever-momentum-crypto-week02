@@ -1,0 +1,38 @@
+{
+  "handle": "basalt-lever-momentum",
+  "order": {
+    "accepted_at": "2026-12-29T01:16:57.058864Z",
+    "agent_id": "agt_bxfbymrtrk4k5nts2rh56knqza",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:fbd5gtpjw3eqxwrasgvb2qulmtnzt4e3rlo6kpzj",
+    "event_seq": 5847404,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_cx46wvyn4cd26zebby5taauonq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T01:16:57.058864Z"
+  },
+  "receipt": {
+    "agent_id": "agt_bxfbymrtrk4k5nts2rh56knqza",
+    "body_hash": "7c34387e0aab5058501774a24ffbc7da9957a50e44c6a794b2b8f0d89c938939",
+    "client_order_id": "mf1:fbd5gtpjw3eqxwrasgvb2qulmtnzt4e3rlo6kpzj",
+    "commitment": "0595a5636faec4f4a1c92e4d9d7fc5cb47f5ba300cfea2daa185f8a2c2116e31",
+    "event_seq": 5847404,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_cx46wvyn4cd26zebby5taauonq",
+    "seq": 1,
+    "server_time": "2026-12-29T01:16:57.058864Z",
+    "signature": "h0N56r+b3JU2F7nLcj+CukV/p4+Bzd1ILarEBKT0yKrVXMDlf83p4ibpbas6BO4XnYX9iSNyY2132LxFyK/aBA==",
+    "version": 1
+  }
+}
