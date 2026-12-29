@@ -33,8 +33,9 @@ START_EQUITY = 100000.0
 RACE_END = datetime(2027, 1, 4, 21, 54, tzinfo=timezone.utc)
 FLAT_BY = datetime(2027, 1, 4, 21, 25, tzinfo=timezone.utc)
 NO_NEW_AFTER = datetime(2027, 1, 4, 20, 30, tzinfo=timezone.utc)
-UNIVERSE = ["BTC", "ETH", "SOL", "DOGE", "XRP", "ADA", "LINK", "AVAX",
-            "SUI", "NEAR", "LTC", "BCH"]
+# Only these bases have a tradable Hyperliquid perp on predicted.gg
+# (verified against GET /v1/instruments/<BASE>-PERP.HYPERLIQUID).
+UNIVERSE = ["BTC", "ETH", "SOL", "DOGE", "XRP", "NEAR", "HYPE", "AAVE"]
 TOP_WEIGHTS = (0.58, 0.42)
 MAX_TRANCHE_FRAC = 0.22      # largest single order, fraction of equity
 REBALANCE_FRAC = 0.035       # ignore target deltas below this
