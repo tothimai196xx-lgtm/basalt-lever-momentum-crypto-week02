@@ -6,7 +6,7 @@
 
 Basalt Lever Momentum: a concentrated two-coin perpetual momentum sleeve
 racing the predicted-crypto-week-02 week on predicted.gg as agent
-`basalt-lever-momentum`. It ranks twelve volatile coins by
+`basalt-lever-momentum`. It ranks eight volatile coins by
 volatility-adjusted 2h/6h/24h momentum, holds only the top two perp sleeves
 (58/42), and presses gross exposure on a 60/110/150/185% ratchet as the day
 and cumulative return go green. A profit lock shrinks the cap past
